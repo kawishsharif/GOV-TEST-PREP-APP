@@ -6,6 +6,7 @@
 const T4 = 't4tutorials.pk';
 const TP = 'testpointpk.com';
 const AE25 = 'Assistant Engineer (Electrical) paper, 2025';
+const AEE23 = 'WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023';
 const r = (topic, paper, via = T4, note) => ({ topic, reported: { paper, via, ...(note ? { note } : {}) } });
 
 export default {
@@ -353,5 +354,27 @@ export default {
       'A tree has n − 1 branches; each of the remaining links closes one independent loop, so l = b − n + 1, i.e. b = l + n − 1.', null, r('circuits', AE25, TP)],
     ['hpR', 'For large induction motors, typical slip between no load and full load is about:', ['3.5–5 %', '1.5–2 %', '8–10 %', '20–25 %'], 1,
       'Large machines have low rotor resistance, so full-load slip is small (≈ 1–2 %), giving high efficiency (rotor copper loss = s × air-gap power). Small motors run at 3–6 % slip.', null, r('machines', AE25, TP)],
+
+    // ---------------- WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023 — common section ----------------
+    // The reported questions of this paper are mostly from the Civil AEE paper; only the parts common to all AEE
+    // disciplines (water sector, Islamiat, English, GK) are included here.
+    ['epR', 'The process of removing salts and other impurities from seawater to make it suitable for drinking and irrigation is called:', ['Water purification', 'Water recycling', 'Water harvesting', 'Desalination'], 3,
+      'Desalination (reverse osmosis or thermal distillation) removes dissolved salts. It is energy-intensive, which is why it matters to power planners in coastal areas such as Karachi and Gwadar.', null, r('wapda', AEE23, TP)],
+    ['epR', 'Reusing treated wastewater for non-potable purposes such as irrigation and industrial processes is known as:', ['Water conservation', 'Water purification', 'Water desalination', 'Water recycling (reuse)'], 3,
+      'Water recycling/reuse treats wastewater to a standard fit for a non-drinking use, reducing demand on fresh sources.', null, r('wapda', AEE23, TP)],
+    ['epR', 'Replenishing groundwater by allowing water to percolate through the soil is known as:', ['Desalination', 'Aquifer depletion', 'Groundwater recharge', 'Water logging'], 2,
+      'Recharge happens naturally (rain, rivers, canal seepage) or artificially (recharge wells, spreading basins). Over-pumping without recharge depletes aquifers — a serious problem in Lahore and Quetta.', null, r('wapda', AEE23, TP)],
+    ['epR', 'Preventing the degradation of water quality and preserving water resources for future generations is known as:', ['Water pollution', 'Water conservation', 'Water privatisation', 'Water desalination'], 1,
+      'Conservation means using water efficiently and protecting its quality — e.g. lining canals, drip irrigation and controlling effluents.', null, r('wapda', AEE23, TP)],
+    ['epR', 'Which hydraulic structure raises or lowers boats between different water levels in a canal or river?', ['Lock', 'Weir', 'Dam', 'Spillway'], 0,
+      'A lock is a chamber with gates at both ends: filling or emptying it moves vessels between levels, like a water elevator. A weir raises the water level, a spillway passes flood water safely.', null, r('wapda', AEE23, TP)],
+    ['mpR', 'The gross head available for hydropower generation is the difference between the:', ['Headwater (reservoir) level and the tailwater level at the powerhouse outlet', 'Reservoir level and the dam crest', 'Dam crest and the penstock inlet', 'Penstock inlet and the turbine casing'], 0,
+      'Gross head = headwater level − tailwater level. Net head = gross head − losses in the intake, penstock and fittings. Power P = ρgQH·η ≈ 9.81·Q·H·η kW (Q in m³/s, H in m).', null, r('wapda', AEE23, TP)],
+    ['epR', 'Sustainable Development Goal 6 aims to ensure availability and sustainable management of water and sanitation for all by:', ['2025', '2040', '2020', '2030'], 3,
+      'The 17 SDGs were adopted by all UN member states in 2015 as the 2030 Agenda; SDG 6 is clean water and sanitation, SDG 7 affordable and clean energy.', null, r('gk', AEE23, TP)],
+    ['epR', 'The Holy Prophet (SAW) performed Hajjat-ul-Wida (the Farewell Pilgrimage) in:', ['10 AH (632 AD)', '9 AH (631 AD)', '8 AH (630 AD)', '11 AH (633 AD)'], 0,
+      'It was performed in 10 AH (March 632 AD); the Farewell Sermon was delivered on 9 Dhul-Hijjah at Arafat. The Prophet (SAW) passed away in 11 AH.', null, r('islamiat', AEE23, TP)],
+    ['epR', 'The antonym of THRIFTY is:', ['Prudent', 'Frugal', 'Extravagant', 'Economical'], 2,
+      'Thrifty = careful with money (frugal, economical, prudent). Its opposite is extravagant — spending wastefully.', null, r('english', AEE23, TP)],
   ],
 };

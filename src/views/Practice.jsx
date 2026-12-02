@@ -48,7 +48,7 @@ export default function Practice() {
       {past.length > 0 && (
         <LinkCard to={base + 'quiz/pastpaper'} icon="trophy" className="border-gold"
           title={`Real past-paper questions (${past.length})`}
-          sub={`Reported from WAPDA, PPSC, NTDC and 2025 AE papers · ${pastDone} attempted · answers checked`} />
+          sub={`WAPDA AEE 2023, WAPDA EE/JE, PPSC, NTDC and 2025 AE papers · ${pastDone} attempted · answers checked`} />
       )}
       <Card>
         <CardTitle>1 · Section</CardTitle>

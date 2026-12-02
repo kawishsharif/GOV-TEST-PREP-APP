@@ -3706,5 +3706,203 @@
   },
   "verifiedSource": "Assistant Engineer (Electrical) paper, 2025",
   "source": "bank"
+ },
+ {
+  "id": "pp-166",
+  "topic": "wapda",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "The process of removing salts and other impurities from seawater to make it suitable for drinking and irrigation is called:",
+  "options": [
+   "Desalination",
+   "Water purification",
+   "Water recycling",
+   "Water harvesting"
+  ],
+  "answer": 0,
+  "explanation": "Desalination (reverse osmosis or thermal distillation) removes dissolved salts. It is energy-intensive, which is why it matters to power planners in coastal areas such as Karachi and Gwadar.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-167",
+  "topic": "wapda",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "Reusing treated wastewater for non-potable purposes such as irrigation and industrial processes is known as:",
+  "options": [
+   "Water purification",
+   "Water desalination",
+   "Water recycling (reuse)",
+   "Water conservation"
+  ],
+  "answer": 2,
+  "explanation": "Water recycling/reuse treats wastewater to a standard fit for a non-drinking use, reducing demand on fresh sources.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-168",
+  "topic": "wapda",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "Replenishing groundwater by allowing water to percolate through the soil is known as:",
+  "options": [
+   "Groundwater recharge",
+   "Water logging",
+   "Desalination",
+   "Aquifer depletion"
+  ],
+  "answer": 0,
+  "explanation": "Recharge happens naturally (rain, rivers, canal seepage) or artificially (recharge wells, spreading basins). Over-pumping without recharge depletes aquifers — a serious problem in Lahore and Quetta.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-169",
+  "topic": "wapda",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "Preventing the degradation of water quality and preserving water resources for future generations is known as:",
+  "options": [
+   "Water desalination",
+   "Water pollution",
+   "Water conservation",
+   "Water privatisation"
+  ],
+  "answer": 2,
+  "explanation": "Conservation means using water efficiently and protecting its quality — e.g. lining canals, drip irrigation and controlling effluents.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-170",
+  "topic": "wapda",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "Which hydraulic structure raises or lowers boats between different water levels in a canal or river?",
+  "options": [
+   "Spillway",
+   "Lock",
+   "Weir",
+   "Dam"
+  ],
+  "answer": 1,
+  "explanation": "A lock is a chamber with gates at both ends: filling or emptying it moves vessels between levels, like a water elevator. A weir raises the water level, a spillway passes flood water safely.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-171",
+  "topic": "wapda",
+  "difficulty": "medium",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "The gross head available for hydropower generation is the difference between the:",
+  "options": [
+   "Reservoir level and the dam crest",
+   "Dam crest and the penstock inlet",
+   "Penstock inlet and the turbine casing",
+   "Headwater (reservoir) level and the tailwater level at the powerhouse outlet"
+  ],
+  "answer": 3,
+  "explanation": "Gross head = headwater level − tailwater level. Net head = gross head − losses in the intake, penstock and fittings. Power P = ρgQH·η ≈ 9.81·Q·H·η kW (Q in m³/s, H in m).",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-172",
+  "topic": "gk",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "Sustainable Development Goal 6 aims to ensure availability and sustainable management of water and sanitation for all by:",
+  "options": [
+   "2020",
+   "2030",
+   "2025",
+   "2040"
+  ],
+  "answer": 1,
+  "explanation": "The 17 SDGs were adopted by all UN member states in 2015 as the 2030 Agenda; SDG 6 is clean water and sanitation, SDG 7 affordable and clean energy.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-173",
+  "topic": "islamiat",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "The Holy Prophet (SAW) performed Hajjat-ul-Wida (the Farewell Pilgrimage) in:",
+  "options": [
+   "9 AH (631 AD)",
+   "8 AH (630 AD)",
+   "11 AH (633 AD)",
+   "10 AH (632 AD)"
+  ],
+  "answer": 3,
+  "explanation": "It was performed in 10 AH (March 632 AD); the Farewell Sermon was delivered on 9 Dhul-Hijjah at Arafat. The Prophet (SAW) passed away in 11 AH.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
+ },
+ {
+  "id": "pp-174",
+  "topic": "english",
+  "difficulty": "easy",
+  "type": "past-paper-style",
+  "style": "Real past paper (reported)",
+  "q": "The antonym of THRIFTY is:",
+  "options": [
+   "Frugal",
+   "Extravagant",
+   "Economical",
+   "Prudent"
+  ],
+  "answer": 1,
+  "explanation": "Thrifty = careful with money (frugal, economical, prudent). Its opposite is extravagant — spending wastefully.",
+  "reported": {
+   "paper": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+   "via": "testpointpk.com"
+  },
+  "verifiedSource": "WAPDA Assistant Executive Engineer paper (OTS), 06-08-2023",
+  "source": "bank"
  }
 ]

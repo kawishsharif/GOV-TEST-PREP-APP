@@ -80,8 +80,26 @@ export function examState(exam) {
   st.settings = Object.assign({}, def, st.settings || {});
   st.settings.sectionWeights = Object.assign({}, def.sectionWeights, st.settings.sectionWeights);
   st.settings.topicWeights = Object.assign({}, def.topicWeights, st.settings.topicWeights);
+  if (upgradeWeights(exam, st.settings)) {
+    if (st.plan) st.plan.stale = true; // regenerate with the new weights
+    queueMicrotask(() => save(exam.id)); // persist (and sync) the upgrade; not during render
+  }
+  packs.set(exam.id, exam);
   cache.set(exam.id, st);
   return st;
+}
+
+const packs = new Map(); // examId -> exam pack, so states merged in later can be upgraded too
+const sameWeights = (a, b) => Object.keys(b).length === Object.keys(a).length && Object.keys(b).every((k) => Number(a[k]) === Number(b[k]));
+/** When the exam pack's official weights change, users still on an old default set move to the new defaults.
+ *  Weights a user edited themselves never match a legacy set, so they are kept. */
+function upgradeWeights(exam, settings) {
+  const legacy = exam.pattern?.legacyWeights || [];
+  if (settings?.sectionWeights && legacy.some((w) => sameWeights(settings.sectionWeights, w))) {
+    settings.sectionWeights = defaultSettings(exam).sectionWeights;
+    return true;
+  }
+  return false;
 }
 
 const pending = new Set();
@@ -116,6 +134,7 @@ export function applyState(examId, next) {
   if (!st) return;
   for (const k of Object.keys(st)) if (!(k in next)) delete st[k];
   Object.assign(st, next);
+  if (packs.has(examId) && upgradeWeights(packs.get(examId), st.settings) && st.plan) st.plan.stale = true;
   pending.add(examId); flushNow(); notify();
 }
 addEventListener('pagehide', flushNow);

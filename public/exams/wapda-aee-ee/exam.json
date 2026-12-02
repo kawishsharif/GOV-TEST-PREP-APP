@@ -9,13 +9,28 @@
     "negativeMarking": false,
     "negativeValue": 0.25,
     "passPercent": 50,
-    "note": "Reported CTS pattern for WAPDA BPS-17. Confirm against the official call letter / CTS notice and adjust in Settings."
+    "note": "WAPDA screening-test notice (Director Recruitment): 100 MCQs / 100 marks, computer-based for BPS-17; engineers 90% subject, 10% English, Pak Studies, Islamiyat, GK & intelligence. 120 minutes, no negative marking (WAPDA 2023 pattern). Confirm on your CTS roll-number slip.",
+    "legacyWeights": [
+      {
+        "EE": 70,
+        "ENG": 10,
+        "GK": 8,
+        "PAK": 5,
+        "REL": 4,
+        "ANA": 3
+      }
+    ],
+    "source": {
+      "title": "WAPDA — Information Regarding Screening Test (Director Recruitment)",
+      "via": "testpointpk.com (WAPDA syllabus, 2023 cycle)",
+      "url": "https://www.testpointpk.com/paper-mcqs/4134/wapda-syllabus-(official)"
+    }
   },
   "sections": [
     {
       "id": "EE",
       "name": "Electrical Engineering",
-      "weight": 70,
+      "weight": 90,
       "topics": [
         {
           "id": "circuits",
@@ -67,7 +82,7 @@
     {
       "id": "ENG",
       "name": "English",
-      "weight": 10,
+      "weight": 2,
       "topics": [
         {
           "id": "english",
@@ -79,7 +94,7 @@
     {
       "id": "GK",
       "name": "General Knowledge & Current Affairs",
-      "weight": 8,
+      "weight": 2,
       "topics": [
         {
           "id": "gk",
@@ -96,7 +111,7 @@
     {
       "id": "PAK",
       "name": "Pakistan Studies",
-      "weight": 5,
+      "weight": 2,
       "topics": [
         {
           "id": "pakstudies",
@@ -108,7 +123,7 @@
     {
       "id": "REL",
       "name": "Islamic Studies / Ethics",
-      "weight": 4,
+      "weight": 2,
       "track": true,
       "topics": [
         {
@@ -128,7 +143,7 @@
     {
       "id": "ANA",
       "name": "Analytical Reasoning & Basic Math",
-      "weight": 3,
+      "weight": 2,
       "topics": [
         {
           "id": "analytical",
@@ -184,5 +199,28 @@
       "analytical"
     ],
     "strategy": "strategy.json"
-  }
+  },
+  "updates": [
+    {
+      "date": "2026-12-02",
+      "title": "Paper weightage: 90% Electrical, 10% general",
+      "text": "WAPDA's screening-test notice for engineers (BPS-16 to 18): 90% post/subject related, 10% English, Pak Studies, Islamiyat, GK & intelligence; 100 MCQs (100 marks), computer-based for BPS-17. Mock tests and the planner now use this split.",
+      "source": "WAPDA Director (Recruitment) notice, via testpointpk.com",
+      "url": "https://www.testpointpk.com/paper-mcqs/4134/wapda-syllabus-(official)"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Applications closed — wait for the roll-number SMS",
+      "text": "Online applications for CTS project 2634 closed on 23 Nov 2026. CTS will send an SMS when roll-number slips (with test date and centre) can be downloaded from ctspak.com. The test date has not been announced yet.",
+      "source": "ctspak.com (project 2634)",
+      "url": "https://ctspak.com/wapda-2634/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Advertisement 125: 25 AEE (Electrical) posts",
+      "text": "Quota: Punjab Open 14, Balochistan Open 3, Sindh (R) Open 2, Sindh (U) Open 2, and one each for Sindh (U) Minority, KPK Minority, FATA/GB Women and FATA/GB Minority. Shortlisting on academics + written test under the WAPDA Recruitment SOP, with extra marks for higher qualification; interview by WAPDA. Queries: CTS WhatsApp 0300-0532200.",
+      "source": "WAPDA advertisement PRD(L)/WAPDA/125(2026-27)",
+      "url": "https://ctspak.com/wapda-2634/assets/files/WAPDA-Ad.pdf"
+    }
+  ]
 }

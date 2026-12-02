@@ -11,6 +11,32 @@ const Acc = ({ t }) => (t.acc == null
   ? <small className="text-sm text-muted-foreground">not started</small>
   : <span className="whitespace-nowrap"><b className="tabular-nums">{Math.round(t.acc * 100)}%</b> <small className="text-muted-foreground">· {t.n}</small></span>);
 
+/** Dated official news about the test (exam.json → updates). Newest open, older ones folded. */
+function TestUpdates({ updates }) {
+  if (!updates?.length) return null;
+  const items = [...updates].sort((a, b) => b.date.localeCompare(a.date));
+  return (
+    <Card className="border-gold/60">
+      <CardTitle><Icon name="flag" className="text-gold" /> Test updates</CardTitle>
+      <div className="divide-y">
+        {items.map((u, i) => (
+          <details key={u.date + u.title} open={i === 0} className="group py-2 first:pt-0 last:pb-0">
+            <summary className="flex cursor-pointer list-none items-start gap-2 [&::-webkit-details-marker]:hidden">
+              <Icon name="chev" className="mt-1 size-4 text-muted-foreground transition-transform group-open:rotate-90" />
+              <span className="min-w-0 flex-1"><b className="block leading-snug">{u.title}</b>
+                <small className="text-xs text-muted-foreground">{fmtDay(u.date, { day: 'numeric', month: 'short', year: 'numeric' })}</small></span>
+            </summary>
+            <div className="mt-1.5 pl-6 text-sm">
+              <p className="mb-1">{u.text}</p>
+              {u.source && <small className="text-xs text-muted-foreground">Source: {u.url ? <a href={u.url} target="_blank" rel="noopener noreferrer">{u.source}</a> : u.source}</small>}
+            </div>
+          </details>
+        ))}
+      </div>
+    </Card>
+  );
+}
+
 /** Name + accuracy, with a full-width bar underneath. */
 const MetricRow = ({ title, sub, t }) => (
   <div className="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1 py-2">
@@ -37,6 +63,7 @@ export default function Dashboard() {
     <Page title={exam.title} sub="Learn & Lead" back="/exams" base={base}
       right={<TopbarButton to={base + 'settings'} label="Settings" icon="settings" />}>
       {active && <LinkCard to={base + 'mock/run'} icon="mock" tone="warning" title="Mock test in progress" sub="Tap to resume — the timer keeps running." />}
+      <TestUpdates updates={exam.updates} />
       <Card>
         <div className="flex items-center gap-4">
           <Ring value={ready} label="ready" />

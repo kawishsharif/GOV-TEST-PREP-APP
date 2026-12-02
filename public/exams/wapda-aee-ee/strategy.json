@@ -1,32 +1,63 @@
 {
   "title": "Top-scorer strategy",
-  "intro": "Merit = academics + written test (+ higher qualification). Your academics are already fixed, so the written test is where rank is decided. A pass (~50%) gets you on the list; the top ranks usually need 80%+. Everything below is aimed at that.",
+  "intro": "Merit = academics + written test (+ extra marks for higher qualification), under the WAPDA Recruitment SOP; WAPDA then interviews the shortlisted. Your academics are fixed, so the written test decides your rank. WAPDA's screening-test notice for engineers puts 90 of the 100 marks on Electrical Engineering — the general sections are only 10 marks. A pass (~50%) gets you on the list; top ranks need 80%+.",
   "sections": [
     {
-      "heading": "Target score sheet (aim: 85/100)",
+      "heading": "Target score sheet (aim: 85+/100)",
       "table": [
-        ["Section", "Qs", "Target"],
-        ["Electrical Engineering", "70", "59–62"],
-        ["English", "10", "9"],
-        ["GK & Current Affairs", "8", "6"],
-        ["Pakistan Studies", "5", "4–5"],
-        ["Islamic Studies / Ethics", "4", "4"],
-        ["Analytical & Math", "3", "3"]
+        [
+          "Section",
+          "Qs",
+          "Target"
+        ],
+        [
+          "Electrical Engineering",
+          "90",
+          "76–80"
+        ],
+        [
+          "English",
+          "2",
+          "2"
+        ],
+        [
+          "GK & Current Affairs",
+          "2",
+          "1–2"
+        ],
+        [
+          "Pakistan Studies",
+          "2",
+          "2"
+        ],
+        [
+          "Islamic Studies / Ethics",
+          "2",
+          "2"
+        ],
+        [
+          "Intelligence / Analytical",
+          "2",
+          "2"
+        ]
       ],
       "items": [
-        "Non-technical sections (30 marks) are where toppers separate themselves: most candidates lose 8–12 marks there. Aim to drop no more than 4.",
-        "In Electrical, the gap between a pass and a top rank is roughly 15 questions — almost all of them classic, repeated concepts plus one-step numericals."
+        "The paper is 90% Electrical: rank is decided in the technical section. A gap of 10 Electrical questions is a gap of 10 marks — no general section can make that up.",
+        "Do not over-invest in GK: it is about 2 questions. Keep English, Pak Studies, Islamiat and IQ to light daily revision (15 minutes) and put the rest of your time into Electrical.",
+        "Split is from WAPDA's 'Information Regarding Screening Test' notice (Director Recruitment). Confirm the final pattern on your CTS roll-number slip."
       ]
     },
     {
       "heading": "What to master first (by marks per hour of study)",
       "items": [
-        "1. Power Systems (≈12 Qs): Ferranti, corona, skin effect, ACSR, SIL, insulators/string efficiency, per-unit, load/demand/diversity factor, HVDC, turbines, pf correction.",
-        "2. Electrical Machines (≈11 Qs): transformer OC/SC tests, losses, max efficiency, Buchholz/breather/conservator; slip, N_s, rotor frequency; DC series/shunt behaviour; synchronous V-curves and paralleling.",
-        "3. Protection & Switchgear (≈9 Qs): most common fault, symmetrical components, relay–application pairs, CT open-circuit rule, SF6/vacuum, arresters, earthing.",
-        "4. Circuits (≈9 Qs): Thevenin/max power, star–delta, 3-phase power, resonance, two-wattmeter.",
-        "5. WAPDA & power sector (≈6 Qs): pure memory — learn the dams table once and revise with flashcards. Cheapest marks in the paper.",
-        "6. Electronics & measurements, Power electronics, Control, EM (≈23 Qs combined): learn the formula sheet and the 'which instrument/device for what' pairs."
+        "1. Power Systems (≈15 Qs): Ferranti, corona, skin effect, ACSR, SIL, insulators/string efficiency, per-unit, load/demand/diversity factor, load flow (NR vs GS), HVDC, FACTS, turbines, pf correction.",
+        "2. Electrical Machines (≈14 Qs): transformer OC/SC tests, losses, max efficiency, Buchholz/breather/conservator; slip, N_s, rotor frequency; DC series/shunt behaviour; synchronous V-curves and paralleling.",
+        "3. Protection & Switchgear (≈12 Qs): most common fault, symmetrical components, relay–application pairs (differential, distance, Buchholz), CT open-circuit rule, SF6/vacuum, arresters, earthing.",
+        "4. Circuits (≈12 Qs): Thevenin/max power, star–delta, 3-phase power, resonance, two-wattmeter, network topology (b = l + n − 1).",
+        "5. Electronics & Measurements (≈9 Qs): instrument–quantity pairs, PMMC vs moving iron, megger, bridges, diodes/BJT, op-amps, AM/FM basics.",
+        "6. WAPDA & power sector (≈8 Qs): dams, HVDC Matiari–Lahore (±660 kV, 4000 MW), water-sector terms (desalination, recharge, SDG 6). Pure memory — revise with flashcards.",
+        "7. Power Electronics (≈8), Control (≈8), EM (≈5): formula sheet plus 'which device/method for what' pairs — state space for MIMO, PWM for SMPS, SCR for high-power rectifiers.",
+        "Real past-paper questions (Practice tab, gold card) are the best single source of the examiner's style — clear all of them at least twice."
       ]
     },
     {
