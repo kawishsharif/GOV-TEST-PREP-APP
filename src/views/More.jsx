@@ -1,5 +1,5 @@
 // "More" tab: everything that is not on the bottom bar.
-import { Page, useExam, useToast, List, ListRow } from '../components/ui.jsx';
+import { Page, useExam, useToast, List, ListRow, FORMULA_PDF } from '../components/ui.jsx';
 import { useSync } from '../components/Account.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { Button } from '@/components/ui/button';
@@ -41,6 +41,7 @@ export default function More() {
         <ListRow to={base + 'quiz/numerical'} icon="calc" title="Numerical drill" sub="Calculation practice with worked steps" />
         <ListRow to={base + 'planner'} icon="calendar" title="Study planner" sub="Day-by-day plan to your test date" />
         <ListRow to={base + 'progress'} icon="chart" title="Progress history" sub="Mock scores and daily accuracy over time" />
+        <ListRow href={FORMULA_PDF} icon="download" title="Formula handbook (PDF)" sub="Download: formulas with symbols, explanations, traps and examples" />
         <ListRow to={base + 'formulas'} icon="printer" title="Formula sheet" sub="Every Electrical formula on one printable page" />
         <ListRow to={base + 'ai'} icon="sparkle" title="AI question generator" sub="Practise against fresh AI-written questions" />
       </List></Card>

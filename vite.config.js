@@ -37,7 +37,7 @@ export default defineConfig({
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,json,webmanifest,woff2,webp}'],
+        globPatterns: ['**/*.{js,css,html,svg,json,webmanifest,woff2,webp,pdf}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
     }),

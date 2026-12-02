@@ -141,11 +141,14 @@ export function Stat({ value, label, to, tone, className }) {
   return to ? <Link to={to} className={cls}>{body}</Link> : <div className={cls}>{body}</div>;
 }
 
+/** The downloadable formula handbook (built by `npm run pdf:formulas`). */
+export const FORMULA_PDF = 'downloads/learn-and-lead-formula-handbook.pdf';
+
 /** Divided list inside a card. */
 export const List = ({ className, children }) => <ul className={cn('m-0 list-none divide-y p-0', className)}>{children}</ul>;
 
 /** One row of a list: optional icon, title + subtitle, and a trailing element (chevron for links). */
-export function ListRow({ to, onClick, icon, title, sub, right, className }) {
+export function ListRow({ to, href, onClick, icon, title, sub, right, className }) {
   const inner = (
     <>
       {icon && <Icon name={icon} className="text-primary" />}
@@ -153,13 +156,14 @@ export function ListRow({ to, onClick, icon, title, sub, right, className }) {
         <b className="block break-words">{title}</b>
         {sub != null && <small className="block text-sm text-muted-foreground">{sub}</small>}
       </div>
-      {right ?? ((to || onClick) && <Icon name="chev" className="text-muted-foreground" />)}
+      {right ?? ((to || onClick) ? <Icon name="chev" className="text-muted-foreground" /> : href ? <Icon name="download" className="text-muted-foreground" /> : null)}
     </>
   );
-  const cls = cn('flex min-h-14 w-full items-center gap-3 px-1 py-2.5 text-left text-inherit no-underline', (to || onClick) && 'cursor-pointer rounded-lg transition-colors hover:bg-accent/60', className);
+  const cls = cn('flex min-h-14 w-full items-center gap-3 px-1 py-2.5 text-left text-inherit no-underline', (to || href || onClick) && 'cursor-pointer rounded-lg transition-colors hover:bg-accent/60', className);
   return (
     <li>
       {to ? <Link className={cls} to={to}>{inner}</Link>
+        : href ? <a className={cls} href={href} download>{inner}</a>
         : onClick ? <button type="button" className={cls} onClick={onClick}>{inner}</button>
           : <div className={cls}>{inner}</div>}
     </li>
@@ -167,13 +171,15 @@ export function ListRow({ to, onClick, icon, title, sub, right, className }) {
 }
 
 /** Highlighted card that links somewhere (resume banners). */
-export function LinkCard({ to, icon, title, sub, tone, className }) {
+export function LinkCard({ to, href, icon, title, sub, tone, className }) {
+  const Tag = href ? 'a' : Link;
+  const target = href ? { href, download: true } : { to };
   return (
-    <Link to={to} className={cn('mb-4 flex min-h-16 items-center gap-3 rounded-xl border bg-card p-4 text-inherit no-underline shadow-card transition-colors hover:bg-accent/40', tone === 'warning' && 'border-warning', className)}>
+    <Tag {...target} className={cn('mb-4 flex min-h-16 items-center gap-3 rounded-xl border bg-card p-4 text-inherit no-underline shadow-card transition-colors hover:bg-accent/40', tone === 'warning' && 'border-warning', className)}>
       <Icon name={icon} className="text-primary" />
       <div className="min-w-0 flex-1"><b className="block">{title}</b>{sub && <small className="block text-sm text-muted-foreground">{sub}</small>}</div>
-      <Icon name="chev" className="text-muted-foreground" />
-    </Link>
+      <Icon name={href ? 'download' : 'chev'} className="text-muted-foreground" />
+    </Tag>
   );
 }
 

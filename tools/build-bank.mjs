@@ -41,7 +41,7 @@ const hashStr = (x) => [...x].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0,
 const err = (m) => { errors++; console.error('  ✗ ' + m); };
 const warn = (m) => { warnings++; console.warn('  ! ' + m); };
 
-for (const examId of await readdir(join(ROOT, 'content'))) {
+for (const examId of (await readdir(join(ROOT, 'content'), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name)) {
   const srcDir = join(ROOT, 'content', examId);
   const outDir = join(ROOT, 'public', 'exams', examId, 'questions');
   await mkdir(outDir, { recursive: true });

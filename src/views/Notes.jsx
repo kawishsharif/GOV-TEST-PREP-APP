@@ -1,6 +1,6 @@
 // Study notes: topic index and topic page (definitions, formulas, most-repeated facts, traps, solved examples).
 import { Link, useParams } from 'react-router-dom';
-import { Page, useExam, Rich, Empty, LinkCard, SectionTitle, List, ListRow } from '../components/ui.jsx';
+import { Page, useExam, Rich, Empty, LinkCard, SectionTitle, List, ListRow, FORMULA_PDF } from '../components/ui.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { Button } from '@/components/ui/button';
 import { Card, CardTitle } from '@/components/ui/card';
@@ -18,6 +18,7 @@ function NotesIndex() {
   return (
     <Page title="Study notes" sub={exam.title} base={base}>
       <LinkCard to={base + 'strategy'} icon="target" className="border-brand" title="Top-scorer strategy" sub="What to master first, time plan for the 120 minutes, high-yield list" />
+      <LinkCard href={FORMULA_PDF} icon="download" className="border-gold" title="Formula handbook (PDF)" sub="87 formula cards with symbols, explanations, exam traps and examples · 22 pages" />
       <LinkCard to={base + 'formulas'} icon="printer" title="Formula sheet" sub="All Electrical formulas on one printable page" />
       {activeSections(exam, st.settings).map((s) => (
         <div key={s.id}>
